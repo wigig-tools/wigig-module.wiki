@@ -1,7 +1,7 @@
 ## Introduction:
 This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. The implemented model can support the following features:
 
-1. DMG Channel Access Periods (BTI + A-BFT + ATI + DTI including both CBAP and Service Periods)
+1. DMG Channel Access Periods (BTI + A-BFT + ATI + DTI including both CBAP and Service Periods).
 1. Sector Level Sweep (SLS) in BHI and DTI.
 1. Abstract PHY layer for DMG CTRL + SC + OFDM.
 1. Fast Session Transfer (FST).
@@ -10,7 +10,6 @@ This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. Th
 1. 60 GHz Directional Antenna Model.
 
 The implementation is based on the available model of WiFi IEEE 802.11 in ns-3. The following paper includes implementation details and evaluation section for this model. If you like the work, please cite our paper:
-
 
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
