@@ -9,7 +9,8 @@ This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. Th
 1. DMG PLCP Model for 802.11ad including TRN Fields.
 1. 60 GHz Directional Antenna Model.
 
-The implementation is based on the available model of WiFi IEEE 802.11 in ns-3. The following paper includes implementation details and evaluation section for this model. If you like the work, please cite our paper:
+The implementation is based on the available model of IEEE 802.11 in ns-3. The following paper includes a background on IEEE 802.11ad, implementation details, and evaluation section for this model. If you use our model in your research, please cite our paper:
+http://eprints.networks.imdea.org/id/eprint/1119
 
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
