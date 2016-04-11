@@ -41,4 +41,6 @@ The previous command builds the required models only to run IEEE 802.11ad with i
 ## Running Scripts:
 The project includes different scripts located in scratch folder to test the previous listed features and mechanisms. At the beginning of each script, we include some description regarding the tested feature + network topology + expected output + usage method.
 
-
+## About:
+For more information about my research, please check my personal website:
+http://people.networks.imdea.org/~hany_assasa/
