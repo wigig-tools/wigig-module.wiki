@@ -1,16 +1,20 @@
 ## Introduction:
-This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. The implemented model can support the following features:
+This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. The implemented model supports the following features:
 
-1. DMG Channel Access Periods (BTI + A-BFT + ATI + DTI including both CBAP and Service Periods).
-1. Sector Level Sweep (SLS) in BHI and DTI.
-1. Abstract PHY layer for DMG CTRL + SC + OFDM.
-1. Fast Session Transfer (FST).
+1. DMG Channel Access Periods (BTI/A-BFT/ATI/DTI with both CBAP and Service Periods).
+1. Beamforming Training (BT) in BHI and DTI.
+1. Abstract DMG PHY layer for DMG CTRL/SC/OFDM.
+1. Fast Session Transfer (FST) Mechanism.
 1. DMG Relay Support (Full Duplex).
-1. DMG PLCP Model for 802.11ad including TRN Fields.
+1. DMG PLCP Model for 802.11ad frame.
 1. 60 GHz Directional Antenna Model.
 
-The implementation is based on the available model of IEEE 802.11 in ns-3. The following paper includes a background on IEEE 802.11ad, implementation details, and evaluation section for this model. If you use our model in your research, please cite our paper:
-http://eprints.networks.imdea.org/1272/
+The implementation is based on the available model of WLAN IEEE 802.11 in ns-3. The following paper includes a background on IEEE 802.11ad, implementation details, and evaluation section for this model. If you use our model in your research,  please cite the following paper: 
+
+**[Implementation and Evaluation of a WLAN IEEE 802.11ad Model in ns-3.](http://dl.acm.org/citation.cfm?id=2915377)**
+Hany Assasa, Joerg Widmer (June 2016)
+The Workshop on ns-3 (WNS3 2016), 15-16 June 2016, Seattle, WA, USA
+
 
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
@@ -19,8 +23,10 @@ We are planning to develop and add the following features to the project:
 1. Fast Link Adaptation.
 1. Dynamic Channel Allocation (Polling).
 1. Reverse Direction Protocol (RDP).
-1. More accurate channel model + propagation model.
-1. Handover support. 
+1. Statistical Channel Model + Raytracing Model for Millimeter-Wave Band.
+1. Beamformed Link Maintenance.
+1. Decentralized Clustering.
+1. Spatial Sharing.
 
 If you are willing to work on one of the previous features, we are happy to collaborate.
 
@@ -38,6 +44,14 @@ The previous command builds the required models only to run IEEE 802.11ad with i
 ## Running Scripts:
 The project includes different scripts located in scratch folder to test the previous listed features and mechanisms. At the beginning of each script, we include some description regarding the tested feature + network topology + expected output + usage method.
 
-## About:
-For more information about my research, please check my personal website:
-http://people.networks.imdea.org/~hany_assasa/
+## Reporting:
+In case of a bug is encountered during the usage of the original model, please report the problem to the following email address (hany.assasa@gmail.com). In the email, please include the following:
+
+1. Simulation file with small description on the simulated scenario and the expected output.
+1. Exact run parameters which caused the simulation to crash.
+
+Please do not report any problem related to your own modification of the original code.
+
+## About the Model:
+The model is developed and maintained by [Hany Assasa](http://people.networks.imdea.org/~hany_assasa/ http://people.networks.imdea.org/~hany_assasa/). For more information about the author research,
+please check his personal website.
