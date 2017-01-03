@@ -34,7 +34,8 @@ If you are willing to work on one of the previous features, we are happy to coll
 Before start using the 802.11ad model, please keep the following in mind:
 1. Understand WLAN IEEE 802.11 MAC/PHY operations. There are plenty of references on the Internet describing CSMA/CA protocol and the evolution of 802.11 protocol.
 1. Get familiar with ns-3 and how to run simulations in ns-3. Have a look on the tutorial page of the simulator.
-1. Finally, understand the existing Wifi Model in ns-3 which implements WLAN IEEE 802.11a/b/g/n/ac.
+1. Understand the existing Wifi Model in ns-3 which implements WLAN IEEE 802.11a/b/g/n/ac.
+1. Finally, do not contact me asking how to use the model or provide you with some documentations on how to use ns-3. Simply, I will ignore your email :)
 Once you have done all these steps, you can proceed with my model.
 
 ## Building The Project:
