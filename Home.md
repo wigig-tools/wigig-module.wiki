@@ -30,6 +30,13 @@ We are planning to develop and add the following features to the project:
 
 If you are willing to work on one of the previous features, we are happy to collaborate.
 
+## Prerequisites:
+Before start using the 802.11ad model, please keep the following in mind:
+1. Understand WLAN IEEE 802.11 MAC/PHY operations. There are plenty of references on the Internet describing CSMA/CA protocol and the evolution of 802.11 protocol.
+1. Get familiar with ns-3 and how to run simulations in ns-3. Have a look on the tutorial page of the simulator.
+1. Finally, understand the existing Wifi Model in ns-3 which implements WLAN IEEE 802.11a/b/g/n/ac.
+Once you have done all these steps, you can proceed with my model.
+
 ## Building The Project:
 The current implementation is based on ns3-25. In order to save time and evaluate the IEEE 802.11ad model only, type the following command:
 
@@ -45,7 +52,7 @@ The previous command builds the required models only to run IEEE 802.11ad with i
 The project includes different scripts located in scratch folder to test the previous listed features and mechanisms. At the beginning of each script, we include some description regarding the tested feature + network topology + expected output + usage method.
 
 ## Reporting:
-In case of a bug is encountered during the usage of the original model, please report the problem to the following email address (hany.assasa@gmail.com). In the email, please include the following:
+In case you come across a bug during the usage of the original model, please report the problem to the following email address (hany.assasa@gmail.com). In the email, please include the following:
 
 1. Simulation file with small description on the simulated scenario and the expected output.
 1. Exact run parameters which caused the simulation to crash.
