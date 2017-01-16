@@ -16,23 +16,23 @@ The implementation is based on the available model of WLAN IEEE 802.11 in ns-3. 
 Hany Assasa, Joerg Widmer (June 2016)
 The Workshop on ns-3 (WNS3 2016), 15-16 June 2016, Seattle, WA, USA
 
-`@inproceedings{Assasa:2016:IEW:2915371.2915377,`
- `author = {Assasa, Hany and Widmer, Joerg},`
- `title = {Implementation and Evaluation of a WLAN IEEE 802.11Ad Model in Ns-3},`
- `booktitle = {Proceedings of the Workshop on Ns-3},`
- `series = {WNS3 '16},`
- `year = {2016},`
- `isbn = {978-1-4503-4216-2},`
- `location = {Seattle, WA, USA},`
- `pages = {57--64},`
- `numpages = {8},`
- `url = {http://doi.acm.org/10.1145/2915371.2915377},`
- `doi = {10.1145/2915371.2915377},`
- `acmid = {2915377},`
- `publisher = {ACM},`
- `address = {New York, NY, USA},`
- `keywords = {60 GHz, IEEE 802.11ad, Millimeter Wave, ns-3},`
-`} `
+    @inproceedings{Assasa:2016:IEW:2915371.2915377,
+     author = {Assasa, Hany and Widmer, Joerg},
+     title = {Implementation and Evaluation of a WLAN IEEE 802.11Ad Model in Ns-3},
+     booktitle = {Proceedings of the Workshop on Ns-3},
+ series = {WNS3 '16},
+ year = {2016},
+ isbn = {978-1-4503-4216-2},
+ location = {Seattle, WA, USA},
+ pages = {57--64},
+ numpages = {8},
+ url = {http://doi.acm.org/10.1145/2915371.2915377},
+ doi = {10.1145/2915371.2915377},
+ acmid = {2915377},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {60 GHz, IEEE 802.11ad, Millimeter Wave, ns-3},
+} 
 
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
