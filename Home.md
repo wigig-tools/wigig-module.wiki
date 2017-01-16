@@ -9,12 +9,30 @@ This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. Th
 1. DMG PLCP Model for 802.11ad frame.
 1. 60 GHz Directional Antenna Model.
 
+## Acknowledgment:
 The implementation is based on the available model of WLAN IEEE 802.11 in ns-3. The following paper includes a background on IEEE 802.11ad, implementation details, and evaluation section for this model. If you use our model in your research,  please cite the following paper: 
 
 **[Implementation and Evaluation of a WLAN IEEE 802.11ad Model in ns-3.](http://dl.acm.org/citation.cfm?id=2915377)**
 Hany Assasa, Joerg Widmer (June 2016)
 The Workshop on ns-3 (WNS3 2016), 15-16 June 2016, Seattle, WA, USA
 
+`@inproceedings{Assasa:2016:IEW:2915371.2915377,`
+ `author = {Assasa, Hany and Widmer, Joerg},`
+ `title = {Implementation and Evaluation of a WLAN IEEE 802.11Ad Model in Ns-3},`
+ `booktitle = {Proceedings of the Workshop on Ns-3},`
+ `series = {WNS3 '16},`
+ `year = {2016},`
+ `isbn = {978-1-4503-4216-2},`
+ `location = {Seattle, WA, USA},`
+ `pages = {57--64},`
+ `numpages = {8},`
+ `url = {http://doi.acm.org/10.1145/2915371.2915377},`
+ `doi = {10.1145/2915371.2915377},`
+ `acmid = {2915377},`
+ `publisher = {ACM},`
+ `address = {New York, NY, USA},`
+ `keywords = {60 GHz, IEEE 802.11ad, Millimeter Wave, ns-3},`
+`} `
 
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
@@ -62,6 +80,6 @@ In case you come across a bug during the usage of the original model, please rep
 
 Please do not report any problem related to your own modification of the original code.
 
-## About the Model:
+## Author Information:
 The model is developed and maintained by [Hany Assasa](http://people.networks.imdea.org/~hany_assasa/ http://people.networks.imdea.org/~hany_assasa/). For more information about the author research,
 please check his personal website.
