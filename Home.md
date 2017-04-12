@@ -9,6 +9,18 @@ This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. Th
 1. DMG PLCP Model for 802.11ad frame.
 1. 60 GHz Directional Antenna Model.
 
+## New Features:
+We just got a [new paper](http://eprints.networks.imdea.org/1566/1/wns3-2017.pdf) accepted in the workshop of ns-3 WN3-2017 about extending the functionalities of the 802.11ad model. The new functionalities include:
+
+1. Half Duplex DMG Relay Support.
+1. Dynamic Channel Allocation (Polling).
+1. Service Period Implementation.
+1. Beamformed Link Maintenance.
+1. Decentralized Clustering.
+1. Spatial Sharing. 
+
+These new features will be merged in this repository either at the end of July or at the beginning of August 2017. If you are interested in one of these features and you want to include in your paper before the official merge, please contact the author of this project for more information.
+
 ## Acknowledgment:
 The implementation is based on the available model of WLAN IEEE 802.11 in ns-3. The following paper includes a background on IEEE 802.11ad, implementation details, and evaluation section for this model. If you use our model in your research,  please cite the following paper: 
 
@@ -37,14 +49,9 @@ The Workshop on ns-3 (WNS3 2016), 15-16 June 2016, Seattle, WA, USA
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
 
-1. Half Duplex DMG Relay Support.
 1. Fast Link Adaptation.
-1. Dynamic Channel Allocation (Polling).
 1. Reverse Direction Protocol (RDP).
 1. Statistical Channel Model + Raytracing Model for Millimeter-Wave Band.
-1. Beamformed Link Maintenance.
-1. Decentralized Clustering.
-1. Spatial Sharing.
 
 If you are willing to work on one of the previous features, we are happy to collaborate.
 
@@ -81,5 +88,4 @@ In case you come across a bug during the usage of the original model, please rep
 Please do not report any problem related to your own modification of the original code.
 
 ## Author Information:
-The model is developed and maintained by [Hany Assasa](http://people.networks.imdea.org/~hany_assasa/ http://people.networks.imdea.org/~hany_assasa/). For more information about the author research,
-please check his personal website.
+The model is developed and maintained by [Hany Assasa](http://people.networks.imdea.org/~hany_assasa/). For more information about the author research, please check his personal website.
