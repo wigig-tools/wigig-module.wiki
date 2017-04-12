@@ -14,7 +14,7 @@ We just got a [new paper](http://eprints.networks.imdea.org/1566/1/wns3-2017.pdf
 
 1. Half Duplex DMG Relay Support.
 1. Dynamic Channel Allocation (Polling).
-1. Service Period Implementation.
+1. Service Period Allocation.
 1. Beamformed Link Maintenance.
 1. Decentralized Clustering.
 1. Spatial Sharing. 
