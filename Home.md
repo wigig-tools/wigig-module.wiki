@@ -43,6 +43,7 @@ The Workshop on ns-3 (WNS3 2016), 15-16 June 2016, Seattle, WA, USA
 **[Extending the IEEE 802.11ad Model: Scheduled Access, Spatial Reuse, Clustering, and Relaying.](http://dl.acm.org/citation.cfm?id=3067667)**
 Hany Assasa, Joerg Widmer (June 2017) 
 The Workshop on ns-3 (WNS3), 13-14 June 2017, Porto, Portugal
+
     @inproceedings{Assasa:2017:EIM:3067665.3067667,
      author = {Assasa, Hany and Widmer, Joerg},
      title = {Extending the IEEE 802.11Ad Model: Scheduled Access, Spatial Reuse, Clustering, and Relaying},
