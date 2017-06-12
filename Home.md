@@ -40,9 +40,26 @@ The Workshop on ns-3 (WNS3 2016), 15-16 June 2016, Seattle, WA, USA
      keywords = {60 GHz, IEEE 802.11ad, Millimeter Wave, ns-3},
     } 
 
-**[Extending the IEEE 802.11ad Model: Scheduled Access, Spatial Reuse, Clustering, and Relaying.](http://eprints.networks.imdea.org/1566/1/wns3-2017.pdf)**
+**[Extending the IEEE 802.11ad Model: Scheduled Access, Spatial Reuse, Clustering, and Relaying.](http://dl.acm.org/citation.cfm?id=3067667)**
 Hany Assasa, Joerg Widmer (June 2017) 
 The Workshop on ns-3 (WNS3), 13-14 June 2017, Porto, Portugal
+    @inproceedings{Assasa:2017:EIM:3067665.3067667,
+     author = {Assasa, Hany and Widmer, Joerg},
+     title = {Extending the IEEE 802.11Ad Model: Scheduled Access, Spatial Reuse, Clustering, and Relaying},
+     booktitle = {Proceedings of the Workshop on Ns-3},
+     series = {WNS3 '17},
+     year = {2017},
+     isbn = {978-1-4503-5219-2},
+     location = {Porto, Portugal},
+     pages = {39--46},
+     numpages = {8},
+     url = {http://doi.acm.org/10.1145/3067665.3067667},
+     doi = {10.1145/3067665.3067667},
+     acmid = {3067667},
+     publisher = {ACM},
+     address = {New York, NY, USA},
+     keywords = {60 GHz, IEEE 802.11ad, Millimeter Wave, WiGig, ns-3},
+    } 
 
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
