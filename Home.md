@@ -5,10 +5,9 @@ This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. Th
 1. Beamforming Training (BT) in BHI and DTI.
 1. Abstract DMG PHY layer for DMG CTRL/SC/OFDM.
 1. Fast Session Transfer (FST) Mechanism.
-1. DMG Relay Support (Full Duplex).
+1. DMG Relay Support (Full Duplex and Half Duplex Modes).
 1. DMG PLCP Model for 802.11ad frame.
 1. 60 GHz Directional Antenna Model.
-1. Half Duplex DMG Relay Support.
 1. Dynamic Channel Allocation (Polling).
 1. Service Period Allocation.
 1. Beamformed Link Maintenance.
