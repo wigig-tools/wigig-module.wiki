@@ -3,17 +3,16 @@ This is a repository for the development of WLAN IEEE 802.11ad model in ns-3. Th
 
 1. DMG Channel Access Periods (BTI/A-BFT/ATI/DTI with both CBAP and Service Periods).
 1. Beamforming Training (BT) in BHI and DTI.
+1. DMG PLCP Model for 802.11ad frame transmission and reception.
 1. Abstract DMG PHY layer for DMG CTRL/SC/OFDM.
+1. 60 GHz Directional Antenna Model.
 1. Fast Session Transfer (FST) Mechanism.
 1. DMG Relay Support (Full Duplex and Half Duplex Modes).
-1. DMG PLCP Model for 802.11ad frame.
-1. 60 GHz Directional Antenna Model.
 1. Dynamic Channel Allocation (Polling).
 1. Service Period Allocation.
 1. Beamformed Link Maintenance.
 1. Decentralized Clustering.
-1. Spatial Sharing. 
-
+1. Spatial Sharing and Interference Assessment. 
 
 ## Acknowledgment:
 The implementation is based on the existing model of the WLAN IEEE 802.11 in ns-3. The following papers include a background on IEEE 802.11ad, implementation details, and evaluation section for this model. If you use our model in your research,  please cite the following papers: 
@@ -65,24 +64,28 @@ The Workshop on ns-3 (WNS3), 13-14 June 2017, Porto, Portugal
 ## Project Road-map:
 We are planning to develop and add the following features to the project:
 
+1. Codebook design for supporting multiple-phased antenna array per device. The codebook
+1. Load custom radiation patterns generated using Matlab Phased Antenna Array Toolbox for sector directivity.
+1. Accurate error models (BER-SNR lookup table for different Modulation and Coding Schemes).
+1. Enchaining beamforming state machine.
+1. Reverse Direction Protocol (RDP) for bi-directional transmission in SP allocation or TxOP allocation..
 1. Fast Link Adaptation.
-1. Reverse Direction Protocol (RDP).
-1. Statistical Channel Model + Raytracing Model for Millimeter-Wave Band.
+1. Statistical Channel Model and Ray-tracing Model for Millimeter-Wave Band.
 
 If you are willing to work on one of the previous features, we are happy to collaborate.
 
 ## Limitation:
 Below is a list of the limitation in the code:
 1. Data communication in SP allocation does not support A-MPDU aggregation and only A-MSDU aggregation. The reason is A-MPDU aggregation requires establishing Block Acknowledgement agreement between the initiator and the responder which requires a bi-directional transmission in the SP allocation. However, communication in SP is only allowed in uni-directional way. To solve the previous problem, Reverse Directional Protocol is required.
-2. The current implementation does not support Multi-AP operation using CSMA/CA. To support Multi-AP scenario, you need to enable Decentralized clustering.
-3. Not all the features have been tested in complex scenarios. In case, you run into bug feel free to report it.
+1. The current implementation does not support Multi-AP operation using CSMA/CA. To support Multi-AP scenario, you need to enable Decentralized clustering.
+1. Not all the features have been tested in complex scenarios. In case, you run into bug feel free to report it.
 
 ## Prerequisites:
 Before start using the 802.11ad model, please keep the following in mind:
 
 1. Understand WLAN IEEE 802.11 MAC/PHY operations. There are plenty of references on the Internet describing CSMA/CA protocol and the evolution of 802.11 protocol.
 1. Get familiar with ns-3 and how to run simulations in ns-3. Have a look on the tutorial page of the simulator.
-1. Understand the existing Wifi Model in ns-3 which implements WLAN IEEE 802.11a/b/g/n/ac.
+1. Understand the existing Wifi Model in ns-3 which implements WLAN IEEE 802.11a/b/g/n/ac/ax.
 1. Finally, do not contact me asking how to use the model or provide you with some documentations on how to use ns-3. Simply, I will ignore your email :)
 
 Once you have completed all these steps, you can proceed with my model.
@@ -99,7 +102,7 @@ The previous command builds the required models only to run IEEE 802.11ad with i
     ./waf build
 
 ## Running Scripts:
-The project includes different scripts located in scratch folder to test the previous listed features and mechanisms. At the beginning of each script, we include some description regarding the tested feature + network topology + expected output + usage method.
+The project includes different scripts located in scratch folder to test the previous listed features and mechanisms. At the beginning of each script, I include some description regarding the tested feature, network topology, expected output, and usage method.
 
 ## Reporting:
 In case you come across a bug during the usage of the original model, please report the problem to the following email address (hany.assasa@gmail.com). In the email, please include the following:
