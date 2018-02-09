@@ -71,6 +71,12 @@ We are planning to develop and add the following features to the project:
 
 If you are willing to work on one of the previous features, we are happy to collaborate.
 
+## Limitation:
+Below is a list of the limitation in the code:
+1. Data communication in SP allocation does not support A-MPDU aggregation and only A-MSDU aggregation. The reason is A-MPDU aggregation requires establishing Block Acknowledgement agreement between the initiator and the responder which requires a bi-directional transmission in the SP allocation. However, communication in SP is only allowed in uni-directional way. To solve the previous problem, Reverse Directional Protocol is required.
+2. The current implementation does not support Multi-AP operation using CSMA/CA. To support Multi-AP scenario, you need to enable Decentralized clustering.
+3. Not all the features have been tested in complex scenarios. In case, you run into bug feel free to report it.
+
 ## Prerequisites:
 Before start using the 802.11ad model, please keep the following in mind:
 
@@ -79,10 +85,10 @@ Before start using the 802.11ad model, please keep the following in mind:
 1. Understand the existing Wifi Model in ns-3 which implements WLAN IEEE 802.11a/b/g/n/ac.
 1. Finally, do not contact me asking how to use the model or provide you with some documentations on how to use ns-3. Simply, I will ignore your email :)
 
-Once you have done all these steps, you can proceed with my model.
+Once you have completed all these steps, you can proceed with my model.
 
 ## Building The Project:
-The current implementation is based on ns3-25. In order to save time and evaluate the IEEE 802.11ad model only, type the following command:
+The current implementation is based on ns3-26. As I changed some of the APIs for both Mesh and Wifi modules, you should disable building their corresponding examples and tests otherwise you would the build will fail. In order to save time and evaluate the IEEE 802.11ad model only, type the following command:
 
     ./waf configure --disable-examples --disable-tests --disable-python --enable-modules='applications','core','internet','point-to-point','wifi'
     ./waf build
