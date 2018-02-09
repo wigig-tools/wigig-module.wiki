@@ -91,7 +91,7 @@ Before start using the 802.11ad model, please keep the following in mind:
 Once you have completed all these steps, you can proceed with my model.
 
 ## Building The Project:
-The current implementation is based on ns3-26. As I changed some of the APIs for both Mesh and Wifi modules, you should disable building their corresponding examples and tests otherwise the build will fail. In order to save time and evaluate the IEEE 802.11ad model only, type the following command:
+The current implementation is based on ns3-26. As I changed some of the Wifi module APIs, this will affect Mesh module too. For this reason you should disable building both examples and tests otherwise the build will fail. In order to save time and evaluate the IEEE 802.11ad model only, type the following command:
 
     ./waf configure --disable-examples --disable-tests --disable-python --enable-modules='applications','core','internet','point-to-point','wifi'
     ./waf build
