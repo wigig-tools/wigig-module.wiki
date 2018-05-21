@@ -78,6 +78,8 @@ Below is a list of the limitation in the code:
 1. Data communication in SP allocation does not support A-MPDU aggregation and only A-MSDU aggregation. The reason is A-MPDU aggregation requires establishing Block Acknowledgement agreement between the initiator and the responder which requires a bi-directional transmission in the SP allocation. However, communication in SP is only allowed in uni-directional way. To solve the previous problem, Reverse Directional Protocol is required.
 1. The current implementation does not support Multi-AP operation using CSMA/CA. To support Multi-AP scenario, you need to enable Decentralized clustering.
 1. Not all the features have been tested in complex scenarios. In case, you run into bug feel free to report it.
+1. The model uses a simplified Error Model contributed by Daniel Halperin in "Augmenting Data Center Networks with
+Multi-gigabit Wireless Links". The error uses a single PER vs SNR curve for all MCSs.
 
 ## Prerequisites:
 Before start using the 802.11ad model, please keep the following in mind:
