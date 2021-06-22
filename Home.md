@@ -45,7 +45,11 @@ ns-3 indices all the nodes in the scenario starting from zero and in the order o
 Due to the decoupling design of the Parametric codebook and the Q-D ray-tracing software, users can analyze and assess the impact of phased antenna array geometries using the same simulated scenario. One can thus compare the impact of antenna array geometry on spatial reuse in the network.
 
 ## Phased Antenna Array Orientation
-By default, all the 2D phased antenna arrays e.g. URA, UCA in the Codebook Generator Application have their antenna normal set to the X-axis. This means that the boresight direction will be aligned with the X-axis while the antenna elements will be distributed in the Y-Z plane. To avoid generating multiple codebook instances for different rotations angles, the Q-D Realization software takes care of adjusting the angle of arrivals (AoAs) and the angle of departures (AoDs) based on the angles of rotation. This makes ns-3 agnostic to the angle of rotations and reduces computation requirements.
+By default, all the 2D phased antenna arrays e.g. URA, UCA in the Codebook Generator Application have their antenna normal set to the X-axis. This means that the boresight direction will be aligned with the X-axis while the antenna elements will be distributed in the Y-Z plane as depicted in the following figure. 
+
+![](https://github.com/wigig-tools/wigig-module/tree/master/img/AntennaArrayOrientation.png)
+
+To avoid generating multiple codebook instances for different rotations angles, the Q-D Realization software takes care of adjusting the angle of arrivals (AoAs) and the angle of departures (AoDs) based on the angles of rotation. This makes ns-3 agnostic to the angle of rotations and reduces computation requirements.
 
 ## Abstract PHY Layer Implementation
 Our PHY layer implementation is abstracted but still provides highly accurate results. We do not implement the full signal processing chain which requires high computation and processing thus increasing simulation time. This is even more prominent in mmWave networks since mmWave devices generate more than ten thousand packets per second due to the high data rates.
