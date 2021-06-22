@@ -47,7 +47,9 @@ Due to the decoupling design of the Parametric codebook and the Q-D ray-tracing 
 ## Phased Antenna Array Orientation
 By default, all the 2D phased antenna arrays e.g. URA, UCA in the Codebook Generator Application have their antenna normal set to the X-axis. This means that the boresight direction will be aligned with the X-axis while the antenna elements will be distributed in the Y-Z plane as depicted in the following figure. 
 
-![](https://github.com/wigig-tools/wigig-module/tree/master/img/AntennaArrayOrientation.png)
+<p align="center">
+  <img src="https://github.com/wigig-tools/wigig-module/blob/master/img/AntennaArrayOrientation.png" />
+</p>
 
 To avoid generating multiple codebook instances for different rotations angles, the Q-D Realization software takes care of adjusting the angle of arrivals (AoAs) and the angle of departures (AoDs) based on the angles of rotation. This makes ns-3 agnostic to the angle of rotations and reduces computation requirements.
 
@@ -65,29 +67,45 @@ DTI can be divided into several access periods of CBAPs and SPs. By default, a D
 ## Link Budget Calculation
 We assume that our phased antenna array is made of (N) Tx/Rx antenna paths. Each Tx/Rx antenna path is connected to an antenna element e.g. patch antenna element. The below Figure depicts the phased antenna array architecture both at the transmitting and receiving sides:
 
+<p align="center">
+  <img width="80%" height="80%" src="https://github.com/wigig-tools/wigig-module/blob/master/img/AntennaArrayArchitecture.png" />
+</p>
+
 On the transmitting side, we assume that each Tx antenna path consists of a power amplifier (PA) followed by a phase shifter (PS). A user has control over the phase shifters to steer the beam towards any direction in space. Additionally, a user can apply custom antenna tapering to control the amplitude of the side lobes. Thus, we have two combined effects on the emitted power. The first one comes from combining the power of (N) PAs:
 
+<p align="center">
 10 * log10(N)
+</p>
 
 The second effect is the result of the antenna array i.e. having N antenna elements:
 
+<p align="center">
 10 * log10(N)
+</p>
 
 Thus, the maximum antenna array gain is:
 
+<p align="center">
 GTx(dBi) = 10 * log10(N^2)
+</p>
 
 On the receiver side, we assume that each Rx antenna path contains a low-noise amplifier (LNA) followed by a phase shifter (PS). Each Rx antenna path generates AWGN noise and we assume noise sources are uncorrelated, thus the total noise power is:
 
- Noise(dBm) = 10 * log10(N)
+<p align="center">
+Noise(dBm) = 10 * log10(N)
+</p>
 
 We also consider the signals of each Rx antenna path combines coherently, thus the power of the combined signal is:
 
- Signal(dBm) = 10 * log10(N^2)
+<p align="center">
+Signal(dBm) = 10 * log10(N^2)
+</p>
 
 As a result, Rx antenna array gain on SNR is:
 
+<p align="center">
 GRx(dB) = Signal(dBm) - Noise(dBm) = 10 * log10(N^2)  - 10 * log10(N) = 10 * log10(N) 
+</p>
 
 ## Experimental DMG/EDMG Adhoc
 We’ve implemented a simple High MAC class named “DmgAdhocWifiMac” which is not a standard-compliant MAC layer. The main motivation behind this class is to get rid of all complexity associated with the scheduling of different access periods in the BI and the necessity to do frequent beamforming training. In this implementation, we assume that the whole BI is allocated for contention-based channel access only. A user can utilize this class to develop his/her own BI structure and beamforming protocol while still using the legacy CBAP channel access scheme. In our scripts, we use this class when we are interested in calculating application throughput without including the overhead associated with the scheduling of different access periods in the BI. To use this class, we must manually align the beam battens of the two communicating devices to achieve high SINR.
