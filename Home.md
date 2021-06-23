@@ -23,7 +23,9 @@ We created a set of helper functions that facilitate manipulating simulation par
 ## Q-D Channel Parameters
 The mmWave band has unique propagation characteristics compared to the sub-6-GHz band. This has an impact on the design of mmWave communication systems. Thus, accurate modeling of the mmWave propagation channel is essential for understanding and designing efficient mmWave communication protocols. We utilize the Spectrum model in ns-3 to model accurately the propagation behavior of the mmWave channel and thus obtain high fidelity results. We model the spectral transmit mask of each channel (1 - 8) in the IEEE 802.11ay standard. Additionally, we model the transmit spectrum mask for bonded channels (2, 3, and 4 bonded channels). We divide the mmWave spectrum into several subbands where the width of each subband corresponds to IEEE 802.11ad OFDM symbol bandwidth (5.156 25 MHz). As a result, the transmit mask of a single channel is divided into 
 
+<p align="center">
 2 * 3.06 GHz/5.156 25 MHz = 1187 subbands 
+</p>
 
 Then. for each subband, we calculate the received power using equations listed in this paper [WNS3 2019]. After calculating the received power for each subband, we integrate the power spectral density to obtain the total received power. To speed up simulation time, we store the calculated channel gain between each pair of nodes using a particular set of beam patterns. This reduces computation overhead since we eliminate per packet channel gain calculation.
 
