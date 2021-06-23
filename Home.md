@@ -122,8 +122,6 @@ Using the parametric codebook class, each DMG/EDMG STA requires storing the stee
     codebookHelper.SetCodebookParameters ("FileName", StringValue ("WigigFiles/Codebook/" + staCodebook + ".txt"));
     codebookHelper.Install (staDevices);
 
-For MIMO communication, we expect the devices to utilize an identical set of phased antenna arrays. For this reason, we’ve introduced a special mode in ns-3 in which a user can create a codebook file with a single phased antenna array and then the ParametricBeambook class replicates virtually that phased antenna array. This reduces the size of the codebook and computation time to extract the directivity of each antenna array in the devices. To enable this mode,
-
 ## Beamforming Trace Helper
 To build a unified interface with the Q-D visualizer software, we’ve built a set of classes that handles the generation of the beamforming results and arranges these results in a pre-defined structure that can be parsed by the Q-D visualizer software. This can simplify the generation of tracing results, as users just need to write a few lines of codes in their simulation scripts, and the corresponding beamforming trace helper class will take care of connecting the correct traces sources of each node in the simulation and generating trace files in the correct format. We use the following name convention for each trace file:
 
